@@ -21,3 +21,5 @@ data/raw/*
 !data/raw/README.md
 data/processed/*
 !data/processed/README.md
+
+wiki/_local/
