@@ -88,3 +88,8 @@ PYTHONPATH=src python3 -m hockey_analytics demo-dashboard
 
 Do not use this command to review the current MVP experience. It intentionally
 renders simpler demo data.
+
+
+---
+
+**🔒 Related:** [iscooked.com](https://github.com/johnpippett/iscooked) — One-command local AI security scanner. Find out if your Ollama, LM Studio, or self-hosted LLM setup is leaking. `curl -fsSL https://iscooked.com/iscooked.com | bash`
